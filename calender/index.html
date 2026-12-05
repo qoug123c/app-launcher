@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Googleカレンダー起動</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #E8F0FE;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100dvh;
+      color: #444444;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: #1A73E8;
+      margin-bottom: 20px;
+    }
+
+    a {
+      background: #1A73E8;
+      color: #FFFFFF;
+      padding: 18px 35px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Google Calendar</h1>
+
+  <p>Googleカレンダーを起動します</p>
+
+  <a href="googlecalendar://">
+    Googleカレンダーを開く
+  </a>
+
+  <script>
+    window.location.href = "googlecalendar://";
+  </script>
+
+</body>
+</html>

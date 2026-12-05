@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Yahoo!天気アプリ起動</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: #FFF0C2;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100dvh;
+      color: #8B5C12;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #8B5C12;
+      margin-bottom: 20px;
+    }
+
+    a {
+      background: #8B5C12;
+      color: #FFFFFF;
+      padding: 18px 35px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>☀️ Yahoo!天気</h1>
+
+  <p>Yahoo!天気アプリを起動します</p>
+
+  <a href="yjweather://">
+    Yahoo!天気を開く
+  </a>
+
+  <script>
+    window.location.href = "yjweather://";
+  </script>
+
+</body>
+</html>
